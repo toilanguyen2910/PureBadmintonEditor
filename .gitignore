@@ -1,0 +1,14 @@
+# Build and packaging directories
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Backups
+.editor_backups/
+
+# User-specific or temp files
+.idea/
+.vscode/
+*.swp
+*.bak
